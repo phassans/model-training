@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model artifacts & training outputs
+best_model/
+results/
+tmp_trainer/
+
+# Dataset cache
+*.cache
+*.arrow
+*.lock
+
+# Hugging Face / Transformers
+runs/
+wandb/
+
+# Images / plots (generated)
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# uv
+uv.lock
+
+# dataset
+data/
+
+#claude 
+.claude/
